@@ -8,4 +8,4 @@
 这里包含了 Leader 智能体与 Partner 智能体两种角色，包含一个 Leader 智能体及若干个共同完成任务的 Partner 智能体的范例。 [详见](https://github.com/AIP-PUB/ACPs-Demo-Project/)   
 
 ## 如何让OpenClaw支持ACPs 的例子 
-[OpenClaw 写作文智能体 - ACPS 包装样例](https://github.com/ankelas/openclaw-acps)    *by [ankelas](https://github.com/ankelas)*
+- [OpenClaw 写作文智能体 - ACPS 包装样例](https://github.com/ankelas/openclaw-acps)    *by [ankelas](https://github.com/ankelas)*
