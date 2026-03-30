@@ -11,4 +11,7 @@
 - [OpenClaw 写作文智能体 - ACPS 包装样例](https://github.com/ankelas/openclaw-acps)    *by [ankelas](https://github.com/ankelas)*
 
 ## 基于 Skill 或 MCP 的智能体快速、无缝地接入 ACPs 生态系统的例子
-- [acps-agent-starter](https://github.com/licongq4km/acps-agent-starter)  *by [licongq4km](https://github.com/licongq4km)*
+- [acps-agent-starter](https://github.com/licongq4km/acps-agent-starter)  *by [licongq4km](https://github.com/licongq4km)*  
+主打任何基于 Skill 或 MCP 的智能体都可以快速、无缝地接入 ACPs 生态系统。  
+支持 ATR，在本地拿到证书文件，然后代码会自动解析并且传入 aip_client 的 tls_context。  
+为了开发阶段方便，如果tls_context解析失败会回退到http，用基于HTTP的AIP封装进行通信。  
