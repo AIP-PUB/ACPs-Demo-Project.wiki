@@ -9,3 +9,6 @@
 
 ## 如何让OpenClaw支持ACPs 的例子 
 - [OpenClaw 写作文智能体 - ACPS 包装样例](https://github.com/ankelas/openclaw-acps)    *by [ankelas](https://github.com/ankelas)*
+
+## 基于 Skill 或 MCP 的智能体快速、无缝地接入 ACPs 生态系统的例子
+- [acps-agent-starter](https://github.com/licongq4km/acps-agent-starter)  *by [licongq4km](https://github.com/licongq4km)*
